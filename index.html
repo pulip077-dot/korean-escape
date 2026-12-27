@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="sticker">
+  <title>사라진 문해력 열쇠를 찾아서 — 속담·관용구 방탈출</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fef7ff;
+      --surface-container-low: #ffffff;
+      --surface-container: #f8eef8;
+      --surface-container-high: #f2e8f2;
+      --on-surface: #2e1a28;
+      --on-surface-variant: #604868;
+      --outline: #907898;
+      --outline-variant: #dcc8e0;
+      --primary: #c2207f;
+      --on-primary: #ffffff;
+      --primary-container: #f080c0;
+      --on-primary-container: #2e1a28;
+      --secondary: #7c52aa;
+      --on-secondary: #ffffff;
+      --tertiary: #0096cc;
+      --error: #c53030;
+      --on-error: #ffffff;
+      --data-1: #c2207f;
+      --data-2: #7c52aa;
+      --data-3: #0096cc;
+      --data-4: #d96a00;
+      --data-context: #c8b8d0;
+      --font-headline: 'Noto Sans KR', 'DM Sans', sans-serif;
+      --font-body: 'Noto Sans KR', 'DM Sans', sans-serif;
+      --font-label: 'Noto Sans KR', 'DM Sans', sans-serif;
+      --rounded: 1rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+      --shadow-pink: 0 4px 16px rgb(224 64 160 / 0.2);
+      --shadow-pink-deep: 0 10px 28px rgb(224 64 160 / 0.32);
+      --shadow-grape: 0 4px 16px rgb(124 82 170 / 0.2);
+      --shadow-grape-deep: 0 10px 28px rgb(124 82 170 / 0.32);
+      --shadow-sky: 0 4px 16px rgb(0 150 204 / 0.2);
+      --pop-scale: scale(1.03);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --positive: #15803d;
+      --positive-bg: #dcfce7;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --error-bg: #fee2e2;
+      --sky-soft: #e0f2fe;
+      --grape-soft: #ede9fe;
+      --pink-soft: #fce7f3;
+      --gold: #f59e0b;
+      --gold-soft: #fef9c3;
+      --focus: #c2207f;
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      line-height: 1.15;
+      letter-spacing: 0;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .display em { font-style: normal; color: var(--primary); }
+    h2, .section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    h3, .card-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .label-voice {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .key-figure {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+      color: var(--on-surface);
+    }
+    .top-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+    }
+    .header-brand { display: grid; gap: var(--space-xs); }
+    .header-subtitle { margin: 0; color: var(--on-surface-variant); font-size: var(--body-size); font-weight: 500; }
+    .segmented {
+      display: inline-flex;
+      background: var(--surface-container-high);
+      padding: var(--space-xs);
+      border-radius: var(--rounded-full);
+      gap: var(--space-xs);
+    }
+    .seg-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border: none;
+      border-radius: var(--rounded-full);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-size: var(--body-size);
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-short) var(--ease-in-out),
+                  color var(--dur-short) var(--ease-in-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .seg-btn:hover { transform: var(--pop-scale); color: var(--on-surface); }
+    .seg-btn.is-active { background: var(--primary); color: var(--on-primary); box-shadow: var(--shadow-pink); }
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+    }
+    .card-sky { box-shadow: var(--shadow-sky); }
+    .card-grape { box-shadow: var(--shadow-grape); }
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-xl);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border: none;
+      border-radius: var(--rounded-full);
+      font-size: var(--body-size);
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-in-out),
+                  opacity var(--dur-micro) var(--ease-in-out);
+    }
+    .btn:hover:not(:disabled) { transform: var(--pop-scale); }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.48; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); color: var(--on-primary); box-shadow: var(--shadow-pink); }
+    .btn-primary:hover:not(:disabled) { box-shadow: var(--shadow-pink-deep); }
+    .btn-secondary { background: var(--secondary); color: var(--on-secondary); box-shadow: var(--shadow-grape); }
+    .btn-secondary:hover:not(:disabled) { box-shadow: var(--shadow-grape-deep); }
+    .btn-soft { background: var(--surface-container); color: var(--on-surface); box-shadow: var(--shadow-sky); }
+    .btn-quiet { background: transparent; color: var(--primary); box-shadow: none; }
+    .btn-quiet:hover:not(:disabled) { background: var(--pink-soft); }
+    .btn-warning { background: var(--warning-bg); color: var(--warning); box-shadow: var(--shadow-pink); }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .badge-pink { background: var(--primary-container); color: var(--on-primary-container); }
+    .badge-grape { background: var(--grape-soft); color: var(--secondary); }
+    .badge-sky { background: var(--sky-soft); color: var(--on-surface); }
+    .badge-positive { background: var(--positive-bg); color: var(--positive); }
+    .badge-warning { background: var(--warning-bg); color: var(--warning); }
+    .badge-error { background: var(--error-bg); color: var(--error); }
+    .badge-gold { background: var(--gold-soft); color: var(--warning); }
+    .field-group { display: grid; gap: var(--space-xs); }
+    .field-label { font-size: var(--label-size); font-weight: 700; color: var(--on-surface-variant); padding-left: var(--space-sm); }
+    .pill-input, .pill-select {
+      min-height: 46px;
+      width: 100%;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      border: 2px solid var(--outline);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+      font-weight: 600;
+      transition: box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-in-out);
+    }
+    .pill-select { padding-right: var(--space-xl); cursor: pointer; }
+    .pill-input:focus, .pill-select:focus { outline: none; background: var(--surface-container-low); box-shadow: 0 0 0 3px var(--primary-container); }
+    .form-row { display: grid; grid-template-columns: minmax(0, 140px) minmax(0, 1fr) auto; gap: var(--space-md); align-items: end; }
+    .student-hud {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-sky);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .hud-keys { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
+    .key-slot {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 38px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      font-weight: 700;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .key-slot.is-unlocked { background: var(--gold-soft); color: var(--warning); box-shadow: var(--shadow-pink); transform: var(--pop-scale); }
+    .hud-stats { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
+    .lobby-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-xl); align-items: center; }
+    .story-banner { background: var(--surface-container); border-radius: var(--rounded); padding: var(--space-md) var(--space-lg); color: var(--on-surface); }
+    .rules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: var(--space-lg); }
+    .rule-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .rule-card:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .rule-card:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+    .progress-track { width: 100%; height: 14px; border-radius: var(--rounded-full); background: var(--surface-container-high); overflow: hidden; }
+    .progress-fill { height: 100%; border-radius: var(--rounded-full); background: var(--tertiary); transition: width var(--dur-long) var(--ease-out); }
+    .mission-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--space-lg); align-items: start; }
+    .scene-stage { background: var(--surface-container); border-radius: var(--rounded-lg); padding: var(--space-md); display: grid; gap: var(--space-md); }
+    .scene-svg-box {
+      width: 100%;
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .scene-svg-box svg { width: 100%; max-width: 420px; height: auto; display: block; }
+    .clue-reveal-box { background: var(--sky-soft); border-radius: var(--rounded); padding: var(--space-md); color: var(--on-surface); font-size: var(--body-size); font-weight: 500; }
+    .options-grid { display: grid; gap: var(--space-sm); }
+    .option-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      width: 100%;
+      min-height: 52px;
+      padding: var(--space-sm) var(--space-lg);
+      border: none;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: 0 2px 0 var(--outline-variant);
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-micro) var(--ease-in-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .option-btn:hover:not(:disabled) { transform: var(--pop-scale); background: var(--pink-soft); box-shadow: var(--shadow-pink); }
+    .option-btn.is-selected { background: var(--primary-container); color: var(--on-primary-container); box-shadow: var(--shadow-pink); }
+    .option-btn.is-wrong { background: var(--error-bg); color: var(--error); opacity: 0.72; cursor: not-allowed; box-shadow: none; }
+    .option-btn.is-correct { background: var(--positive-bg); color: var(--positive); box-shadow: var(--shadow-sky); }
+    .option-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 800;
+      font-size: var(--label-size);
+    }
+    .feedback-box { border-radius: var(--rounded); padding: var(--space-md) var(--space-lg); display: grid; gap: var(--space-sm); }
+    .feedback-box.is-hint { background: var(--warning-bg); color: var(--on-surface); }
+    .feedback-box.is-success { background: var(--positive-bg); color: var(--on-surface); }
+    .feedback-box.is-error { background: var(--error-bg); color: var(--error); }
+    .cipher-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: var(--space-md); }
+    .cipher-clue-card { background: var(--surface-container); border-radius: var(--rounded); padding: var(--space-md); text-align: center; display: grid; gap: var(--space-xs); }
+    .cipher-digit-big { font-size: 2rem; font-weight: 900; color: var(--primary); font-variant-numeric: tabular-nums; }
+    .dial-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-md); }
+    .dial-unit {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      justify-items: center;
+      gap: var(--space-xs);
+      min-width: 84px;
+      box-shadow: var(--shadow-grape);
+    }
+    .dial-value { font-size: 2.25rem; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--on-surface); line-height: 1; padding: var(--space-xs) 0; }
+    .dial-step-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--rounded-full);
+      border: none;
+      background: var(--surface-container-low);
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 1.25rem;
+      cursor: pointer;
+      box-shadow: var(--shadow-pink);
+      transition: transform var(--dur-short) var(--ease-bounce);
+    }
+    .dial-step-btn:hover { transform: var(--pop-scale); }
+    .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: var(--space-md); }
+    .review-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .review-card:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .review-card:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: var(--space-md); }
+    .kpi-card { background: var(--surface-container-low); border-radius: var(--rounded); box-shadow: var(--shadow-pink); padding: var(--space-lg); display: grid; gap: var(--space-xs); }
+    .kpi-card:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .kpi-card:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+    .kpi-value { font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.25rem); font-weight: 900; font-variant-numeric: tabular-nums; color: var(--primary); line-height: 1.1; }
+    .kpi-card:nth-child(2) .kpi-value { color: var(--secondary); }
+    .kpi-card:nth-child(3) .kpi-value { color: var(--on-surface); }
+    .kpi-card:nth-child(4) .kpi-value { color: var(--positive); }
+    .dashboard-split { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: var(--space-lg); align-items: start; }
+    .qr-box {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 210px;
+      box-shadow: var(--shadow-sky);
+    }
+    .qr-box svg { width: 196px; height: 196px; display: block; }
+    .lollipop-list { display: grid; gap: var(--space-sm); }
+    .lollipop-row { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 74px; gap: var(--space-md); align-items: center; padding: var(--space-xs) 0; }
+    .lollipop-label { font-size: var(--label-size); font-weight: 700; color: var(--on-surface); display: flex; align-items: center; gap: var(--space-xs); }
+    .lollipop-track { position: relative; height: 16px; border-radius: var(--rounded-full); background: var(--surface-container-high); overflow: visible; }
+    .lollipop-bar { height: 100%; border-radius: var(--rounded-full); background: var(--data-1); position: relative; transition: width var(--dur-long) var(--ease-out); min-width: 0; }
+    .lollipop-bar.is-medium { background: var(--data-2); }
+    .lollipop-bar.is-low { background: var(--data-3); }
+    .lollipop-dot {
+      position: absolute;
+      right: -5px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 12px;
+      height: 12px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      box-shadow: 0 0 0 3px var(--data-1);
+    }
+    .lollipop-bar.is-medium .lollipop-dot { box-shadow: 0 0 0 3px var(--data-2); }
+    .lollipop-bar.is-low .lollipop-dot { box-shadow: 0 0 0 3px var(--data-3); }
+    .lollipop-val { text-align: right; font-weight: 800; font-size: var(--label-size); font-variant-numeric: tabular-nums; color: var(--on-surface); }
+    .table-wrap { overflow-x: auto; border-radius: var(--rounded); }
+    .sticker-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    .sticker-table th { background: var(--surface-container); color: var(--on-surface-variant); font-size: var(--label-size); font-weight: 700; text-align: left; padding: var(--space-sm) var(--space-md); white-space: nowrap; }
+    .sticker-table th:first-child { border-radius: var(--rounded-full) 0 0 var(--rounded-full); }
+    .sticker-table th:last-child { border-radius: 0 var(--rounded-full) var(--rounded-full) 0; }
+    .sticker-table td { padding: var(--space-sm) var(--space-md); font-size: var(--body-size); color: var(--on-surface); vertical-align: middle; }
+    .sticker-table tbody tr:nth-child(even) { background: var(--surface-container); }
+    .is-hidden { display: none !important; }
+    .stack-md { display: grid; gap: var(--space-md); }
+    .stack-lg { display: grid; gap: var(--space-lg); }
+    .row-wrap { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center; }
+    .row-between { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-md); }
+    .toolbar-row { display: flex; flex-wrap: wrap; gap: var(--space-md); align-items: end; justify-content: space-between; }
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-in { animation: popIn var(--dur-long) var(--ease-bounce) both; }
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 480px) {
+      .lollipop-row { grid-template-columns: minmax(0, 1fr) 64px; }
+      .lollipop-label { grid-column: 1 / -1; }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-sm); gap: var(--space-md); }
+      .hero-panel { padding: var(--space-lg); }
+      .lobby-grid, .mission-grid, .dashboard-split, .form-row { grid-template-columns: 1fr; }
+      .top-header { padding: var(--space-md); }
+      .segmented { width: 100%; }
+      .seg-btn { flex: 1 1 0; padding: var(--space-sm); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <header class="top-header">
+      <div class="header-brand">
+        <div class="row-wrap">
+          <span class="badge badge-pink">똑똑 문해력 방탈출</span>
+          <span class="badge badge-grape">초등 속담·관용구 5개 관문</span>
+        </div>
+        <h1 class="display">사라진 <em>문해력</em> 열쇠를 찾아서</h1>
+        <p class="header-subtitle">속담과 관용구 비밀을 풀어 황금 열쇠 5개와 4자리 암호를 모으고 비밀 도서관을 탈출하세요!</p>
+      </div>
+      <nav class="segmented" aria-label="화면 전환">
+        <button type="button" id="tab-game" class="seg-btn is-active" onclick="switchMode('game')">
+          <i data-lucide="key-round" aria-hidden="true"></i>
+          <span>학생 방탈출</span>
+        </button>
+        <button type="button" id="tab-teacher" class="seg-btn" onclick="switchMode('teacher')">
+          <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+          <span>교사 대시보드 · QR</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="view-game" class="stack-lg">
+      <section id="student-hud" class="student-hud is-hidden" aria-label="도전 현황">
+        <div class="row-wrap">
+          <span id="hud-player-badge" class="badge badge-pink">도전자</span>
+          <span id="hud-gate-badge" class="badge badge-grape">제1관문</span>
+        </div>
+        <div id="hud-keys" class="hud-keys" aria-label="열쇠 5개 획득 현황"></div>
+        <div class="hud-stats">
+          <span id="hud-score-badge" class="badge badge-sky">점수 0점</span>
+          <span id="hud-retry-badge" class="badge badge-positive">재도전 극복 0회</span>
+          <span id="hud-timer-badge" class="badge badge-gold">00:00</span>
+        </div>
+      </section>
+
+      <section id="stage-lobby" class="hero-panel stack-lg animate-in">
+        <div class="lobby-grid">
+          <div class="stack-md">
+            <div class="row-wrap">
+              <span class="badge badge-gold">긴급 미션</span>
+              <span class="badge badge-sky">총 5관문 · 10문제 + 암호 자물쇠</span>
+            </div>
+            <h2>잠겨 버린 비밀 도서관, 열쇠 5개를 모아 탈출하라!</h2>
+            <div class="story-banner">
+              똑똑 문해력 도서관 문이 찰칵! 굳게 잠겨 버렸어요. 박사님이 남긴 속담과 관용구 수수께끼를 풀면 <strong>황금 열쇠</strong>와 <strong>비밀 암호 숫자</strong>가 하나씩 열립니다. 혹시 문제를 틀려도 걱정하지 마세요! <strong>시각 힌트</strong>를 보고 다시 도전하면 열쇠를 꼭 얻을 수 있답니다.
+            </div>
+
+            <form id="entry-form" class="form-row" onsubmit="handleEntrySubmit(event)">
+              <div class="field-group">
+                <label class="field-label" for="input-student-num">번호 (출석 번호)</label>
+                <input id="input-student-num" class="pill-input" type="number" min="1" max="50" placeholder="예: 7" required>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="input-student-name">이름</label>
+                <input id="input-student-name" class="pill-input" type="text" maxlength="16" placeholder="예: 김똑똑" required>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i data-lucide="door-open" aria-hidden="true"></i>
+                <span>입장하기</span>
+              </button>
+            </form>
+
+            <div id="lobby-error" class="feedback-box is-error is-hidden" role="alert"></div>
+
+            <div id="lobby-resume-box" class="feedback-box is-hint is-hidden">
+              <div class="row-between">
+                <div><strong id="lobby-resume-text">진행 중인 도전 기록이 있습니다.</strong></div>
+                <div class="row-wrap">
+                  <button type="button" class="btn btn-secondary" onclick="resumeSavedPlay()">이어서 도전하기</button>
+                  <button type="button" class="btn btn-quiet" onclick="discardActiveSession()">새로 시작하기</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="scene-stage">
+            <div class="scene-svg-box">
+              <svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="5개의 자물쇠가 걸린 비밀 도서관 문 일러스트">
+                <rect x="16" y="14" width="348" height="232" rx="24" fill="var(--surface-container)" />
+                <path d="M110 232 V104 C110 56 270 56 270 104 V232 Z" fill="var(--secondary)" />
+                <path d="M124 232 V110 C124 72 256 72 256 110 V232 Z" fill="var(--primary)" />
+                <rect x="140" y="132" width="42" height="72" rx="10" fill="var(--primary-container)" />
+                <rect x="198" y="132" width="42" height="72" rx="10" fill="var(--primary-container)" />
+                <circle cx="144" cy="88" r="11" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" />
+                <circle cx="167" cy="74" r="11" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" />
+                <circle cx="190" cy="68" r="11" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" />
+                <circle cx="213" cy="74" r="11" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" />
+                <circle cx="236" cy="88" r="11" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" />
+                <path d="M174 166 V152 C174 140 206 140 206 152 V166" fill="none" stroke="var(--gold-soft)" stroke-width="7" stroke-linecap="round" />
+                <rect x="166" y="164" width="48" height="38" rx="10" fill="var(--gold)" />
+                <circle cx="190" cy="180" r="5" fill="var(--on-surface)" />
+                <rect x="187.5" y="183" width="5" height="9" rx="2" fill="var(--on-surface)" />
+                <rect x="34" y="156" width="56" height="44" rx="10" fill="var(--surface-container-low)" stroke="var(--tertiary)" stroke-width="3" />
+                <path d="M44 170 H80 M44 182 H72" stroke="var(--on-surface-variant)" stroke-width="3" stroke-linecap="round" />
+                <circle cx="316" cy="96" r="18" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="4" />
+                <path d="M316 114 V162 M316 146 H330 M316 158 H326" stroke="var(--gold)" stroke-width="5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="row-between">
+              <span class="label-voice">비밀 도서관 잠금 상태: 열쇠 0 / 5</span>
+              <span class="badge badge-grape">도서관 수호자: 똑똑 박사님</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-card">
+            <span class="badge badge-pink">미션 1 · 관문 돌파</span>
+            <h3>그림 힌트 보고 속담·관용구 풀기</h3>
+            <p class="header-subtitle">각 관문마다 생생한 그림 단서가 놓여 있어요. 돋보기 힌트를 눌러 숨은 뜻을 찾아보세요.</p>
+          </div>
+          <div class="rule-card">
+            <span class="badge badge-sky">미션 2 · 오답 재도전</span>
+            <h3>틀려도 힌트 보고 끝까지 해결!</h3>
+            <p class="header-subtitle">오답을 고르면 자물쇠 힌트가 열립니다. 포기하지 않고 다시 풀어내면 재도전 점수를 받아요.</p>
+          </div>
+          <div class="rule-card">
+            <span class="badge badge-grape">미션 3 · 4자리 자물쇠</span>
+            <h3>암호 숫자 모아 최종 탈출!</h3>
+            <p class="header-subtitle">1~4관문에서 모은 4개의 비밀번호 숫자를 마지막 황금 자물쇠에 맞추면 탈출 성공!</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="stage-play" class="stack-lg is-hidden">
+        <div class="card stack-md">
+          <div class="row-between">
+            <div class="row-wrap">
+              <span id="gate-badge" class="badge badge-pink">제1관문</span>
+              <h2 id="gate-title">낡은 농부의 창고</h2>
+            </div>
+            <span id="question-counter" class="badge badge-grape">문제 1 / 10</span>
+          </div>
+          <p id="gate-story" class="header-subtitle"></p>
+          <div class="progress-track" aria-label="진행률">
+            <div id="play-progress-fill" class="progress-fill" style="width: 10%;"></div>
+          </div>
+        </div>
+
+        <div class="mission-grid">
+          <div class="card card-sky stack-md">
+            <div class="row-between">
+              <h3>시각적 단서 칠판</h3>
+              <button type="button" id="btn-visual-clue" class="btn btn-soft" onclick="toggleVisualClue()">
+                <i data-lucide="search" aria-hidden="true"></i>
+                <span>돋보기 힌트 보기</span>
+              </button>
+            </div>
+            <div class="scene-stage">
+              <div id="scene-svg-box" class="scene-svg-box"></div>
+              <div id="visual-clue-text" class="clue-reveal-box is-hidden"></div>
+            </div>
+            <div class="stack-md">
+              <span class="label-voice">모은 암호 단서 (4자리 비밀번호)</span>
+              <div id="cipher-tray" class="row-wrap"></div>
+            </div>
+          </div>
+
+          <div class="card card-grape stack-md">
+            <div class="row-between">
+              <span id="q-category-badge" class="badge badge-grape">속담 추리</span>
+              <span id="q-attempt-badge" class="badge badge-sky">첫 번째 도전</span>
+            </div>
+            <h3 id="q-prompt" class="section-title"></h3>
+            <div id="q-context-box" class="story-banner"></div>
+            <div id="options-list" class="options-grid" role="radiogroup" aria-label="보기 선택"></div>
+            <div id="feedback-box" class="feedback-box is-hidden" aria-live="polite"></div>
+            <div class="row-between">
+              <button type="button" id="btn-submit-answer" class="btn btn-primary" onclick="submitAnswer()" disabled>
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>정답 확인하기</span>
+              </button>
+              <button type="button" id="btn-next-question" class="btn btn-secondary is-hidden" onclick="advanceFromQuestion()">
+                <span id="btn-next-label">다음 문제로 이동</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stage-gate-clear" class="hero-panel stack-lg is-hidden animate-in">
+        <div class="row-wrap">
+          <span class="badge badge-gold">관문 돌파 성공!</span>
+          <span id="gate-clear-key-badge" class="badge badge-pink">황금 열쇠 획득</span>
+        </div>
+        <h2 id="gate-clear-title" class="display"></h2>
+        <p id="gate-clear-desc" class="header-subtitle"></p>
+        <div class="story-banner row-between">
+          <div class="stack-md">
+            <span class="label-voice">해독된 비밀 암호 단서</span>
+            <h3 id="gate-clear-cipher-note"></h3>
+          </div>
+          <div id="gate-clear-digit" class="cipher-digit-big">9</div>
+        </div>
+        <div class="row-wrap">
+          <button type="button" class="btn btn-primary" onclick="proceedToNextGate()">
+            <i data-lucide="unlock" aria-hidden="true"></i>
+            <span id="btn-proceed-gate-label">다음 관문으로 출발</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="stage-vault" class="hero-panel stack-lg is-hidden animate-in">
+        <div class="row-wrap">
+          <span class="badge badge-gold">최종 탈출 관문</span>
+          <span class="badge badge-pink">열쇠 5개 모두 수집 완료!</span>
+        </div>
+        <h2 class="display">황금 <em>비밀번호</em> 자물쇠를 풀어라!</h2>
+        <p class="header-subtitle">1~4관문을 통과하며 얻은 4개의 열쇠 암호 단서를 순서대로 자물쇠에 맞추면 비밀 도서관 문이 활짝 열립니다.</p>
+        <div id="vault-clue-cards" class="cipher-cards-grid"></div>
+        <div class="card card-grape stack-md">
+          <h3 style="text-align: center;">4자리 비밀번호 입력기</h3>
+          <div class="dial-row">
+            <div class="dial-unit">
+              <span class="label-voice">1번 자리</span>
+              <button type="button" class="dial-step-btn" aria-label="1번 자리 올리기" onclick="stepDial(0, 1)">+</button>
+              <div id="dial-val-0" class="dial-value">0</div>
+              <button type="button" class="dial-step-btn" aria-label="1번 자리 내리기" onclick="stepDial(0, -1)">−</button>
+            </div>
+            <div class="dial-unit">
+              <span class="label-voice">2번 자리</span>
+              <button type="button" class="dial-step-btn" aria-label="2번 자리 올리기" onclick="stepDial(1, 1)">+</button>
+              <div id="dial-val-1" class="dial-value">0</div>
+              <button type="button" class="dial-step-btn" aria-label="2번 자리 내리기" onclick="stepDial(1, -1)">−</button>
+            </div>
+            <div class="dial-unit">
+              <span class="label-voice">3번 자리</span>
+              <button type="button" class="dial-step-btn" aria-label="3번 자리 올리기" onclick="stepDial(2, 1)">+</button>
+              <div id="dial-val-2" class="dial-value">0</div>
+              <button type="button" class="dial-step-btn" aria-label="3번 자리 내리기" onclick="stepDial(2, -1)">−</button>
+            </div>
+            <div class="dial-unit">
+              <span class="label-voice">4번 자리</span>
+              <button type="button" class="dial-step-btn" aria-label="4번 자리 올리기" onclick="stepDial(3, 1)">+</button>
+              <div id="dial-val-3" class="dial-value">0</div>
+              <button type="button" class="dial-step-btn" aria-label="4번 자리 내리기" onclick="stepDial(3, -1)">−</button>
+            </div>
+          </div>
+          <div id="vault-feedback" class="feedback-box is-hidden" aria-live="polite"></div>
+          <div style="text-align: center;">
+            <button type="button" class="btn btn-primary" onclick="unlockFinalVault()">
+              <i data-lucide="key-round" aria-hidden="true"></i>
+              <span>황금 자물쇠 열고 탈출하기!</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="stage-victory" class="stack-lg is-hidden animate-in">
+        <div class="hero-panel stack-lg">
+          <div class="row-between">
+            <div class="stack-md">
+              <div class="row-wrap">
+                <span class="badge badge-positive">탈출 대성공!</span>
+                <span class="badge badge-gold">황금 열쇠 5개 완주</span>
+                <span id="sheet-sync-badge" class="badge badge-sky is-hidden">구글 시트 전송 완료</span>
+              </div>
+              <h2 id="victory-headline" class="display">축하합니다! 도서관 <em>탈출</em> 성공!</h2>
+              <p id="victory-summary" class="header-subtitle"></p>
+            </div>
+            <svg width="116" height="116" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="5" />
+              <path d="M40 38 H80 V58 C80 72 71 81 60 83 C49 81 40 72 40 58 Z" fill="var(--gold)" />
+              <path d="M40 44 H28 C28 58 34 62 40 62" fill="none" stroke="var(--gold)" stroke-width="5" stroke-linecap="round" />
+              <path d="M80 44 H92 C92 58 86 62 80 62" fill="none" stroke="var(--gold)" stroke-width="5" stroke-linecap="round" />
+              <rect x="55" y="81" width="10" height="14" fill="var(--warning)" />
+              <rect x="44" y="93" width="32" height="8" rx="4" fill="var(--primary)" />
+            </svg>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="label-voice">최종 점수</span>
+              <div id="vic-score" class="kpi-value">0점</div>
+              <span class="label-voice">1차 정답 10점 · 재도전 극복 7점</span>
+            </div>
+            <div class="kpi-card">
+              <span class="label-voice">첫 시도 정답</span>
+              <div id="vic-first-try" class="kpi-value">0 / 10</div>
+              <span class="label-voice">단번에 푼 문제 수</span>
+            </div>
+            <div class="kpi-card">
+              <span class="label-voice">오답 재도전 극복</span>
+              <div id="vic-retry-count" class="kpi-value">0회</div>
+              <span class="label-voice">힌트로 끝까지 해결!</span>
+            </div>
+            <div class="kpi-card">
+              <span class="label-voice">탈출 소요 시간</span>
+              <div id="vic-time" class="kpi-value">00:00</div>
+              <span class="label-voice">비밀번호 해독 완료</span>
+            </div>
+          </div>
+
+          <div class="row-wrap">
+            <button type="button" class="btn btn-primary" onclick="startNewStudentFromVictory()">
+              <i data-lucide="user-plus" aria-hidden="true"></i>
+              <span>새 학생으로 도전하기</span>
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="switchMode('teacher')">
+              <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+              <span>교사 대시보드에서 결과 확인</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="card stack-md">
+          <div class="row-between">
+            <h3>오늘 정복한 속담·관용구 10선 복습 도감</h3>
+            <span class="badge badge-grape">똑똑 문해력 핵심 정리</span>
+          </div>
+          <div id="victory-review-grid" class="review-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <section id="view-teacher" class="stack-lg is-hidden">
+      <div class="card stack-md">
+        <div class="toolbar-row">
+          <div class="field-group" style="flex: 1 1 260px;">
+            <label class="field-label" for="input-class-title">학급 활동 제목</label>
+            <input id="input-class-title" class="pill-input" type="text" value="우리 반 속담·관용구 방탈출" oninput="updateClassTitle(this.value)">
+          </div>
+          <div class="row-wrap">
+            <button type="button" class="btn btn-secondary" onclick="loadDemoClassData()">
+              <i data-lucide="sparkles" aria-hidden="true"></i>
+              <span>체험용 학급 예시 데이터 불러오기</span>
+            </button>
+            <button type="button" class="btn btn-soft" onclick="exportClassCsv()">
+              <i data-lucide="download" aria-hidden="true"></i>
+              <span>결과 CSV 저장</span>
+            </button>
+            <button type="button" id="btn-reset-records" class="btn btn-warning" onclick="resetAllRecords(this)">
+              <i data-lucide="trash-2" aria-hidden="true"></i>
+              <span>기록 초기화</span>
+            </button>
+          </div>
+        </div>
+        <div id="teacher-notice" class="feedback-box is-success is-hidden" aria-live="polite"></div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="label-voice">참여 학생 수</span>
+          <div id="kpi-total-students" class="kpi-value">0명</div>
+          <span id="kpi-total-sub" class="label-voice">도전 기록 대기 중</span>
+        </div>
+        <div class="kpi-card">
+          <span class="label-voice">탈출 완료율</span>
+          <div id="kpi-escape-rate" class="kpi-value">0%</div>
+          <span id="kpi-escape-sub" class="label-voice">0명 탈출 성공</span>
+        </div>
+        <div class="kpi-card">
+          <span class="label-voice">학급 평균 점수</span>
+          <div id="kpi-avg-score" class="kpi-value">0점</div>
+          <span class="label-voice">100점 만점 기준</span>
+        </div>
+        <div class="kpi-card">
+          <span class="label-voice">오답 재도전 성공률</span>
+          <div id="kpi-retry-rate" class="kpi-value">0%</div>
+          <span id="kpi-retry-sub" class="label-voice">힌트 활용 재도전 극복</span>
+        </div>
+      </div>
+
+      <div class="dashboard-split">
+        <div class="card card-sky stack-md">
+          <div class="row-between">
+            <h3>교실 공유용 QR 코드</h3>
+            <span class="badge badge-sky">실시간 QR 생성</span>
+          </div>
+          <div id="qr-svg-box" class="qr-box" aria-label="교실 공유 QR 코드"></div>
+          <div class="field-group">
+            <label class="field-label" for="input-qr-text">공유 링크 또는 학급 입장 코드</label>
+            <input id="input-qr-text" class="pill-input" type="text" maxlength="90" value="똑똑문해력-방탈출-미션" oninput="updateQrText(this.value)">
+          </div>
+          <p class="header-subtitle" style="margin: 0;">학급 패들렛·클래스룸 주소나 입장 코드를 입력하면 즉시 스캔 가능한 QR 코드가 만들어집니다. 칠판 화면에 띄워 학생들과 공유해 보세요.</p>
+          <div class="row-wrap">
+            <button type="button" class="btn btn-primary" onclick="copyShareGuide()">
+              <i data-lucide="copy" aria-hidden="true"></i>
+              <span>입장 안내 문구 복사</span>
+            </button>
+          </div>
+          <div id="qr-copy-status" class="feedback-box is-success is-hidden" aria-live="polite"></div>
+        </div>
+
+        <div class="card card-wrapper stack-md">
+          <div class="row-between">
+            <div>
+              <h3>문항별 학급 1차 오답률</h3>
+              <p class="header-subtitle" style="margin: 0;">학생들이 처음 풀 때 가장 많이 헷갈린 속담·관용구 순위입니다.</p>
+            </div>
+            <span class="badge badge-pink">수업 복습 포인트</span>
+          </div>
+          <div id="error-rate-chart" class="lollipop-list"></div>
+        </div>
+      </div>
+
+      <div class="card card-grape stack-md">
+        <div class="toolbar-row">
+          <div>
+            <h3>학생별 탈출 현황 및 오답 재도전 성과</h3>
+            <p class="header-subtitle" style="margin: 0;">번호·이름, 탈출 단계, 점수, 힌트 재도전으로 극복한 문항을 한눈에 확인합니다.</p>
+          </div>
+          <div class="row-wrap" style="align-items: end;">
+            <div class="field-group">
+              <label class="field-label" for="filter-status">상태 필터</label>
+              <select id="filter-status" class="pill-select" onchange="renderTeacherDashboard()">
+                <option value="all">전체 학생</option>
+                <option value="escaped">탈출 완료</option>
+                <option value="playing">진행 중</option>
+                <option value="retry_hero">재도전 극복 우수</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="sort-students">정렬 기준</label>
+              <select id="sort-students" class="pill-select" onchange="renderTeacherDashboard()">
+                <option value="number">번호순</option>
+                <option value="score">점수 높은 순</option>
+                <option value="recent">최근 활동 순</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div id="teacher-empty-state" class="story-banner stack-md is-hidden">
+          <strong>아직 입장한 학생 기록이 없습니다.</strong>
+          <p class="header-subtitle" style="margin: 0;">상단 '학생 방탈출' 탭에서 번호와 이름을 입력해 게임을 진행하거나, '체험용 학급 예시 데이터 불러오기' 버튼을 눌러 학급 통계 화면을 미리 살펴보세요.</p>
+        </div>
+
+        <div id="teacher-table-wrap" class="table-wrap">
+          <table class="sticker-table">
+            <thead>
+              <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>탈출 현황</th>
+                <th>점수</th>
+                <th>1차 정답</th>
+                <th>오답 재도전 성과</th>
+                <th>다시 풀어본 문항</th>
+                <th>소요 시간</th>
+              </tr>
+            </thead>
+            <tbody id="teacher-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer style="padding: var(--space-sm) var(--space-md); text-align: center;">
+      <p class="label-voice" style="margin: 0;">출처: 똑똑 문해력 (속담과 관용구 1~50회 학습 자료 및 36~40화 영상 콘텐츠) 바탕으로 제작</p>
+    </footer>
+  </div>
+
+  <script>
+    // ★ 구글 앱스 스크립트 웹 앱 URL을 여기에 붙여넣으세요. (예: 'https://script.google.com/macros/s/.../exec')
+    const GOOGLE_SHEET_URL = '';
+    const LOCAL_STORAGE_KEY = 'proverb_escape_room_state_v1';
+
+    const GATES = [
+      { id: 1, title: '제1관문 · 낡은 농부의 창고', story: '오래된 창고 벽에 농기구와 필통 저울 그림이 걸려 있어요. 두 문제를 풀어 첫 번째 황금 열쇠를 얻으세요!', cipherDigit: 9, cipherClue: '90도로 굽은 농기구 \'낫\'의 각도에서 숫자 [ 9 ] 발견!', cipherShort: '굽은 낫 각도(90°)' },
+      { id: 2, title: '제2관문 · 흔들리는 개울물 다리', story: '앞에는 튼튼해 보이는 돌다리와 좁은 외나무다리가 놓여 있어요. 다리의 비밀을 풀어야 무사히 건널 수 있어요!', cipherDigit: 2, cipherClue: '외나무다리 위에서 정면으로 마주친 [ 2 ]명의 라이벌에서 숫자 [ 2 ] 발견!', cipherShort: '외나무다리 두 라이벌' },
+      { id: 3, title: '제3관문 · 호랑이와 고양이의 다락방', story: '다락방 천장 그림자 속에 동물과 신체와 관련된 비유가 숨어 있어요. 숨은 뜻을 맞혀 사다리를 내리세요!', cipherDigit: 4, cipherClue: '고양이 [ 4 ]발과 귀의 굳은살 단서에서 숫자 [ 4 ] 발견!', cipherShort: '다락방 고양이 네 발' },
+      { id: 4, title: '제4관문 · 조마조마 경기장 보물 상자', story: '넓은 경기장 한가운데 보물 상자가 반짝여요! 물 만난 고기처럼 힘차게 관용구를 해독해 볼까요?', cipherDigit: 7, cipherClue: '경기장 럭키 [ 7 ]번 등번호 선수에서 숫자 [ 7 ] 발견!', cipherShort: '경기장 럭키 7번' },
+      { id: 5, title: '제5관문 · 최후의 황금 자물쇠', story: '드디어 도서관 출구 앞입니다! 마지막 두 문제를 풀고 지금까지 모은 4자리 비밀번호로 탈출하세요!', cipherDigit: null, cipherClue: '다섯 번째 열쇠 완성! 이제 4자리 자물쇠를 열 차례예요.', cipherShort: '최종 탈출 열쇠' }
+    ];
+
+    const QUESTIONS = [
+      { id: 'q1', gateId: 1, shortLabel: '낫 놓고 기역 자도 모른다', category: '속담 추리', prompt: '다음 농기구 그림 단서를 보고, 빈칸에 들어갈 말과 뜻이 바르게 짝지어진 것을 고르세요.', context: '"매일 보는 낫을 옆에 두고도 [ ? ] 자도 모른다면 아는 것이 없는 사람이지. 끊임없이 배우려는 자세가 필요해!"', visualClue: '돋보기 단서: 벼나 잡초를 벨 때 쓰던 \'낫\'은 거의 90도로 굽어 있어서 한글 자음 \'ㄱ(기역)\' 모양과 똑같이 생겼어요!', svgId: 'sickle', options: ['기역 — 매우 단순한 글자조차 모를 만큼 아는 것이 없다', '니은 — 물건을 소중히 다루지 않아 자주 잃어버린다', '디귿 — 농사일을 너무 열심히 해서 쉴 틈이 없다', '미음 — 이웃과 사이가 좋지 않아 말을 섞지 않는다'], correctIndex: 0, hint: '힌트: 그림 속 낫이 꺾인 모양을 가만히 보세요! 어떤 한글 자음(ㄱ, ㄴ, ㄷ, ㅁ)과 가장 닮았나요?', explanation: '90도로 굽은 농기구 \'낫\'은 한글 \'ㄱ(기역)\' 모양과 닮았습니다. 매일 보던 낫을 놓고도 기역 자조차 모를 정도로 아는 것이 없을 때 \'낫 놓고 기역 자도 모른다\'라고 합니다.', example: '예시: 컴퓨터를 매일 쓰면서도 전원 켜는 법만 알고 다른 기능은 전혀 몰라 낫 놓고 기역 자도 모르는 셈이었어.' },
+      { id: 'q2', gateId: 1, shortLabel: '배보다 배꼽이 더 크다', category: '속담 상황', prompt: '아래 그림 속 민지의 고민 상황에 가장 잘 어울리는 속담은 무엇인가요?', context: '"인터넷에서 5,000원짜리 필통을 사려는데 배송비가 6,000원이네! 진짜 [ ? ] 상황이잖아."', visualClue: '돋보기 단서: 진짜 주인공인 필통(5,000원)보다 곁다리인 배송비(6,000원)가 더 무겁고 커졌어요!', svgId: 'belly', options: ['닭똥 같은 눈물', '배보다 배꼽이 더 크다', '꿩 먹고 알 먹고', '개똥도 약에 쓰려면 없다'], correctIndex: 1, hint: '힌트: 우리 몸에서 커다란 \'배\'와 그 가운데 작은 \'배꼽\'을 비교해 보세요. 주된 것보다 곁다리가 더 커진 상황이에요!', explanation: '\'배보다 배꼽이 더 크다\'는 본래의 것(필통 값)보다 곁다리가 되는 것(배송비)이 더 크거나 많을 때 쓰는 속담입니다.', example: '예시: 5,000원짜리 필통을 사려는데 배송비가 6,000원이라니, 배보다 배꼽이 더 크다.' },
+      { id: 'q3', gateId: 2, shortLabel: '돌다리도 두들겨 보고 건너라', category: '속담 지혜', prompt: '화강암으로 만든 튼튼한 돌다리가 무너질 위험을 막기 위해 떠오르는 속담과 뜻은 무엇인가요?', context: '"분명 잘 아는 수학 문제였는데 방심해서 계산 실수를 했네. 다음부턴 다 풀고 꼭 다시 확인해야지!"', visualClue: '돋보기 단서: 튼튼한 아치형 화강암 돌다리도 물살이나 홍수 때문에 미세한 금이 갈 수 있어요. 건너기 전에 꼭 두들겨 살펴봐야 해요!', svgId: 'stonebridge', options: ['돌다리도 두들겨 보고 건너라 — 잘 아는 일이라도 세심하게 살피고 주의하라', '소 잃고 외양간 고친다 — 다리가 무너진 뒤에야 돌을 주워 모은다', '까마귀 날자 배 떨어진다 — 아무 관련 없는 일이 우연히 함께 일어난다', '세 살 버릇 여든까지 간다 — 어릴 때 생긴 습관은 커서도 고치기 어렵다'], correctIndex: 0, hint: '힌트: 아무리 튼튼해 보이는 돌다리라도 혹시 금이 갔는지 확인하고 건너라는 교훈이에요!', explanation: '\'돌다리도 두들겨 보고 건너라\'는 튼튼하고 잘 아는 일이라도 틈이 생길 수 있으니 세심하게 주의하고 다시 확인하라는 뜻을 담고 있습니다.', example: '예시: 방심한 사이에 실수를 하고 말았네. 돌다리도 두들겨 보고 건너라고 했으니 풀고 나서 다시 확인해야겠다.' },
+      { id: 'q4', gateId: 2, shortLabel: '원수는 외나무다리에서 만난다', category: '속담 상황', prompt: '좁은 통나무 다리 위에서 피할 수 없이 딱 마주친 두 사람! 이 장면을 나타내는 속담은 무엇인가요?', context: '"달리기 1등과 2등을 앞다투던 라이벌 친구를 최종 결승전에서 또 만나게 되다니! 좋아, 정정당당하게 겨뤄 보자!"', visualClue: '돋보기 단서: 통나무 한 개로 만든 외나무다리는 한 사람이 겨우 건널 수 있어서 중간에 되돌아가거나 비켜 갈 수가 없어요!', svgId: 'logbridge', options: ['호랑이도 제 말 하면 온다', '지렁이도 밟으면 꿈틀한다', '원수는 외나무다리에서 만난다', '고래 싸움에 새우 등 터진다'], correctIndex: 2, hint: '힌트: 한 개의 통나무로 만든 좁은 다리 위에서는 싫어도 정면으로 마주칠 수밖에 없다는 속담이에요!', explanation: '\'원수는 외나무다리에서 만난다\'는 사이가 좋지 않거나 겨뤄야 하는 상대를 피할 수 없는 곳에서 우연히 마주치게 된다는 뜻입니다.', example: '예시: 원수는 외나무다리에서 만난다더니, 결승에서 라이벌 친구를 딱 마주쳤구나!' },
+      { id: 'q5', gateId: 3, shortLabel: '고양이 목에 방울 달기', category: '속담 추리', prompt: '실천하기 어려운 계획을 두고 말로만 의논하며 시간 낭비할 때 쓰는 속담은 무엇인가요?', context: '"좋은 방법 같지만 아무도 직접 나서서 할 수 없잖아. 실행에 옮기지 못할 일을 두고 의논만 하고 있으니 답답해!"', visualClue: '돋보기 단서: 쥐들이 회의를 열어 \'고양이 목에 방울을 달자\'고 멋진 계획을 세웠지만, 정작 무서워서 나서는 쥐가 아무도 없어요!', svgId: 'catbell', options: ['고양이 목에 방울 달기', '수박 겉 핥기', '누워서 침 뱉기', '호떡집에 불난 것 같다'], correctIndex: 0, hint: '힌트: 말로는 그럴듯하지만 실제로 무서운 동물에게 다가가 실행할 수 없는 일을 뜻하는 동물 속담이에요!', explanation: '\'고양이 목에 방울 달기\'는 실행에 옮기지 못할 일을 두고 의논만 한다는 뜻의 속담입니다.', example: '예시: 실행에 옮기지 못할 일을 두고 시간 낭비만 하다니… 고양이 목에 방울 달기네.' },
+      { id: 'q6', gateId: 3, shortLabel: '귀에 못이 박히다', category: '관용어 해독', prompt: '"숙제부터 하라는 말을 귀에 못이 박히게 들었다"에서 관용구의 뜻과 \'못\'의 의미가 바른 것은 무엇인가요?', context: '"엄마가 매일 같은 잔소리를 하셔서 이제는 듣기만 해도 외울 정도야!"', visualClue: '돋보기 단서: 벽에 박는 쇠 못이 아니라, 자꾸 부딪히고 스쳐서 피부에 딱딱하게 생기는 \'굳은살\'을 뜻해요!', svgId: 'earnail', options: ['같은 말을 여러 번 들음 · \'못\'은 단단한 굳은살을 의미함', '남의 비밀을 몰래 엿들음 · \'못\'은 작은 연못을 의미함', '갑자기 깜짝 놀라 귀가 멍해짐 · \'못\'은 뾰족한 바늘을 의미함', '남의 말을 전혀 듣지 않음 · \'못\'은 단단한 자물쇠를 의미함'], correctIndex: 0, hint: '힌트: \'못\'은 손발이나 귀에 무엇인가 자꾸 닿아 생기는 단단한 살(굳은살)이에요. 같은 말을 몇 번이나 들었을까요?', explanation: '\'귀에 못이 박히다\'는 같은 말을 여러 번 들을 때 쓰는 관용구이며, 여기서 \'못\'은 피부에 배긴 단단한 굳은살을 의미합니다.', example: '예시: 공부하라는 소리를 귀에 못이 박히게 들었어.' },
+      { id: 'q7', gateId: 4, shortLabel: '물 만난 고기', category: '관용어 해독', prompt: '어려운 형편에서 벗어나 자신의 실력을 마음껏 발휘할 좋은 상황을 만났을 때 쓰는 관용어는?', context: '"동네 골목에서만 공을 차던 친구가 넓은 잔디 운동장에 나오자 눈빛이 달라지며 멋지게 골을 넣었어!"', visualClue: '돋보기 단서: 아가미로 숨 쉬는 물고기가 답답한 바닥에서 벗어나 시원한 물속으로 풍덩! 신나게 헤엄치고 있어요!', svgId: 'fishwater', options: ['그림의 떡', '물 만난 고기', '게 눈 감추듯', '간이 콩알만 해지다'], correctIndex: 1, hint: '힌트: 물 밖에서 힘없던 생물이 자기 집인 물속에 들어가 팔딱팔딱 살아난 모습을 떠올려 보세요!', explanation: '\'물 만난 고기\'는 물 밖에서 힘들어하던 고기가 물을 만난 것처럼, 어려운 형편에서 벗어나 크게 활약할 상황을 만난다는 뜻입니다.', example: '예시: 우와, 넓은 운동장에 나오니까 물 만난 고기처럼 뛰어다니는구나!' },
+      { id: 'q8', gateId: 4, shortLabel: '손에 땀을 쥐다', category: '관용어 상황', prompt: '쇼트트랙 결승선 통과 순간이나 서커스 줄타기를 볼 때처럼 아슬아슬하고 조마조마한 마음을 뜻하는 관용어는?', context: '"빙판 위 대표 선수가 결승선 앞에서 스케이트 앞날을 밀어 넣는 순간, 모두 숨을 죽이고 지켜보았어!"', visualClue: '돋보기 단서: 너무 긴장해서 두 주먹을 꽉 움켜쥐었더니 손바닥에 송글송글 땀이 맺힌 모습이에요!', svgId: 'sweathands', options: ['발이 넓다', '무릎을 치다', '손이 빠르다', '손에 땀을 쥐다'], correctIndex: 3, hint: '힌트: 축구 승부차기나 야구 9회말 만루처럼 너무 긴장될 때 두 손으로 무엇을 꽉 쥐게 되나요?', explanation: '\'손에 땀을 쥐다\'는 아슬아슬하여 마음이 조마조마하고 아주 애가 타는 상황을 표현하는 관용구입니다.', example: '예시: 아슬아슬하게 줄타는 곡예사를 보니 나도 모르게 손에 땀을 쥐게 되는구나!' },
+      { id: 'q9', gateId: 5, shortLabel: '백지장도 맞들면 낫다', category: '속담 지혜', prompt: '혼자서 할 수도 있는 가벼운 일이라도 여럿이 힘을 합치면 더 쉽고 즐겁다는 뜻을 가진 속담은?', context: '"무거운 교실 책상을 혼자 옮기기 힘들지? 친구와 양쪽에서 같이 들면 훨씬 가볍게 옮길 수 있어!"', visualClue: '돋보기 단서: 얇고 가벼운 하얀 종이 한 장(백지장)도 두 친구가 양쪽 끝을 맞잡고 함께 들고 있어요!', svgId: 'paperlift', options: ['백지장도 맞들면 낫다', '공든 탑이 무너지랴', '굼벵이도 구르는 재주가 있다', '하나를 보면 열을 안다'], correctIndex: 0, hint: '힌트: 하얀 종이(백지장)를 마주 보고 함께 드는 그림을 살펴보세요!', explanation: '\'백지장도 맞들면 낫다\'는 아무리 쉬운 일이라도 여럿이 힘을 합치면 더 쉽고 즐겁게 할 수 있다는 뜻입니다.', example: '예시: 백지장도 맞들면 낫다고 하잖아. 우리 같이 들자!' },
+      { id: 'q10', gateId: 5, shortLabel: '한배를 타다', category: '관용어 해독', prompt: '서로 입장이나 처지가 같아져서 운명을 함께 하게 되었음을 비유하는 관용어는 무엇인가요?', context: '"친구야, 우리 모두 같은 팀으로 대회에 나가게 되었으니 이제 마음을 모아 끝까지 최선을 다해 우승하자!"', visualClue: '돋보기 단서: 거친 파도 위에서 두 친구가 \'같은 배\'에 나란히 타고 힘차게 노를 젓고 있어요!', svgId: 'sameboat', options: ['발 벗고 나서다', '깨가 쏟아지다', '한배를 타다', '눈에 넣어도 아프지 않다'], correctIndex: 2, hint: '힌트: \'한배\'는 같은 배를 뜻해요. 같은 탈것을 타고 목적지까지 함께 나아간다는 관용구예요!', explanation: '\'한배를 타다\'는 운명을 같이 하다, 입장이나 처지가 같다는 뜻을 가진 관용어입니다.', example: '예시: 친구야, 우린 이제 한배를 탄 거나 마찬가지야. 그러니 최선을 다해 우승하자.' }
+    ];
+
+    const VAULT_CODE = '9247';
+
+    let appState = {
+      classTitle: '우리 반 속담·관용구 방탈출',
+      qrShareText: '똑똑문해력-방탈출-미션',
+      records: [],
+      activeSession: null
+    };
+
+    let currentMode = 'game';
+    let selectedOptionIndex = null;
+    let currentQuestionSolved = false;
+    let currentQuestionFailedIndices = [];
+    let currentQuestionAttempts = 0;
+    let dialDigits = [0, 0, 0, 0];
+    let timerInterval = null;
+    let visualClueOpen = false;
+
+    async function loadInitialState() {
+      let saved = null;
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          saved = await window.notebookAppApi.getAppState();
+        } else {
+          const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+          if (raw) saved = JSON.parse(raw);
+        }
+        if (saved && typeof saved === 'object') {
+          appState = {
+            classTitle: typeof saved.classTitle === 'string' ? saved.classTitle : appState.classTitle,
+            qrShareText: typeof saved.qrShareText === 'string' ? saved.qrShareText : appState.qrShareText,
+            records: Array.isArray(saved.records) ? saved.records : [],
+            activeSession: saved.activeSession || null
+          };
+        }
+      } catch (err) {}
+
+      const titleInput = document.getElementById('input-class-title');
+      if (titleInput) titleInput.value = appState.classTitle;
+      const qrInput = document.getElementById('input-qr-text');
+      if (qrInput) qrInput.value = appState.qrShareText;
+
+      checkLobbyResume();
+      renderTeacherQr(appState.qrShareText);
+      renderTeacherDashboard();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') window.notebookAppApi.notifyAppReady();
+    }
+
+    async function persistAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(appState);
+        } else {
+          localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(appState));
+        }
+      } catch (err) {}
+    }
+
+    function sendResultToGoogleSheet(session) {
+      const badge = document.getElementById('sheet-sync-badge');
+      if (!GOOGLE_SHEET_URL) {
+        if (badge) {
+          badge.textContent = '로컬 저장 완료 (시트 URL 미설정)';
+          badge.classList.remove('is-hidden');
+        }
+        return;
+      }
+      const retriedList = [];
+      const qMap = session.questionResults || {};
+      QUESTIONS.forEach(function(q, idx) {
+        if (qMap[q.id] && qMap[q.id].retried) retriedList.push((idx + 1) + '번');
+      });
+
+      const payload = {
+        studentNumber: session.studentNumber,
+        studentName: session.studentName,
+        escaped: session.escaped,
+        score: session.score,
+        firstTryCount: session.firstTryCount,
+        retrySuccessCount: session.retrySuccessCount,
+        elapsedSec: session.elapsedSec,
+        retriedList: retriedList.length > 0 ? retriedList.join(', ') : '없음'
+      };
+
+      fetch(GOOGLE_SHEET_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function() {
+        if (badge) {
+          badge.textContent = '구글 시트 전송 완료';
+          badge.classList.remove('is-hidden');
+        }
+      }).catch(function() {
+        if (badge) {
+          badge.textContent = '시트 전송 대기 (오프라인/차단)';
+          badge.classList.remove('is-hidden');
+        }
+      });
+    }
+
+    function switchMode(mode) {
+      currentMode = mode;
+      const gameView = document.getElementById('view-game');
+      const teacherView = document.getElementById('view-teacher');
+      const tabGame = document.getElementById('tab-game');
+      const tabTeacher = document.getElementById('tab-teacher');
+      if (mode === 'teacher') {
+        gameView.classList.add('is-hidden');
+        teacherView.classList.remove('is-hidden');
+        tabGame.classList.remove('is-active');
+        tabTeacher.classList.add('is-active');
+        renderTeacherDashboard();
+        renderTeacherQr(appState.qrShareText);
+      } else {
+        teacherView.classList.add('is-hidden');
+        gameView.classList.remove('is-hidden');
+        tabTeacher.classList.remove('is-active');
+        tabGame.classList.add('is-active');
+      }
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function showGameStage(stageId) {
+      ['stage-lobby', 'stage-play', 'stage-gate-clear', 'stage-vault', 'stage-victory'].forEach(function(id) {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('is-hidden', id !== stageId);
+      });
+      const hud = document.getElementById('student-hud');
+      if (hud) hud.classList.toggle('is-hidden', stageId === 'stage-lobby' || stageId === 'stage-victory');
+    }
+
+    function checkLobbyResume() {
+      const box = document.getElementById('lobby-resume-box');
+      const text = document.getElementById('lobby-resume-text');
+      if (!box || !text) return;
+      if (appState.activeSession && !appState.activeSession.escaped) {
+        const s = appState.activeSession;
+        text.textContent = `${s.studentNumber}번 ${s.studentName} 학생이 제${s.currentGate}관문을 진행 중입니다 (${s.currentQuestionIndex + 1}/10번 문제).`;
+        box.classList.remove('is-hidden');
+      } else {
+        box.classList.add('is-hidden');
+      }
+    }
+
+    function handleEntrySubmit(event) {
+      if (event) event.preventDefault();
+      const numEl = document.getElementById('input-student-num');
+      const nameEl = document.getElementById('input-student-name');
+      const errEl = document.getElementById('lobby-error');
+      const numVal = parseInt(numEl.value, 10);
+      const nameVal = String(nameEl.value || '').trim();
+      if (isNaN(numVal) || numVal < 1 || numVal > 50) {
+        errEl.textContent = '출석 번호를 1부터 50 사이의 숫자로 입력해 주세요.';
+        errEl.classList.remove('is-hidden');
+        return;
+      }
+      if (!nameVal) {
+        errEl.textContent = '이름을 한 글자 이상 입력해 주세요.';
+        errEl.classList.remove('is-hidden');
+        return;
+      }
+      errEl.classList.add('is-hidden');
+      const now = Date.now();
+      appState.activeSession = {
+        id: 'stu_' + now + '_' + Math.floor(Math.random() * 1000),
+        studentNumber: numVal,
+        studentName: nameVal,
+        startedAt: now,
+        updatedAt: now,
+        elapsedSec: 0,
+        currentGate: 1,
+        currentQuestionIndex: 0,
+        unlockedKeys: [],
+        score: 0,
+        firstTryCount: 0,
+        retrySuccessCount: 0,
+        totalRetryAttempts: 0,
+        escaped: false,
+        inVault: false,
+        questionResults: {}
+      };
+      syncActiveToRecords();
+      persistAppState();
+      startTimer();
+      renderPlayQuestion();
+      showGameStage('stage-play');
+    }
+
+    function resumeSavedPlay() {
+      if (!appState.activeSession) return;
+      startTimer();
+      if (appState.activeSession.inVault) {
+        renderVaultStage();
+        showGameStage('stage-vault');
+      } else {
+        renderPlayQuestion();
+        showGameStage('stage-play');
+      }
+    }
+
+    function discardActiveSession() {
+      appState.activeSession = null;
+      stopTimer();
+      persistAppState();
+      checkLobbyResume();
+    }
+
+    function syncActiveToRecords() {
+      const s = appState.activeSession;
+      if (!s) return;
+      const idx = appState.records.findIndex(function(r) { return r.id === s.id; });
+      const snapshot = {
+        id: s.id,
+        studentNumber: s.studentNumber,
+        studentName: s.studentName,
+        startedAt: s.startedAt,
+        updatedAt: Date.now(),
+        elapsedSec: s.elapsedSec,
+        currentGate: s.currentGate,
+        unlockedKeysCount: s.unlockedKeys.length,
+        score: s.score,
+        firstTryCount: s.firstTryCount,
+        retrySuccessCount: s.retrySuccessCount,
+        totalRetryAttempts: s.totalRetryAttempts,
+        escaped: s.escaped,
+        questionResults: JSON.parse(JSON.stringify(s.questionResults)),
+        isDemo: false
+      };
+      if (idx >= 0) appState.records[idx] = snapshot;
+      else appState.records.push(snapshot);
+    }
+
+    function startTimer() {
+      stopTimer();
+      timerInterval = setInterval(function() {
+        if (!appState.activeSession || appState.activeSession.escaped) return;
+        appState.activeSession.elapsedSec += 1;
+        const badge = document.getElementById('hud-timer-badge');
+        if (badge) badge.textContent = formatDuration(appState.activeSession.elapsedSec);
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    }
+
+    function formatDuration(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    }
+
+    function updateStudentHud() {
+      const s = appState.activeSession;
+      if (!s) return;
+      document.getElementById('hud-player-badge').textContent = `${s.studentNumber}번 ${s.studentName}`;
+      document.getElementById('hud-gate-badge').textContent = s.inVault ? '최종 자물쇠' : `제${s.currentGate}관문`;
+      document.getElementById('hud-score-badge').textContent = `점수 ${s.score}점`;
+      document.getElementById('hud-retry-badge').textContent = `재도전 극복 ${s.retrySuccessCount}회`;
+      document.getElementById('hud-timer-badge').textContent = formatDuration(s.elapsedSec);
+      let html = '';
+      for (let k = 1; k <= 5; k++) {
+        const unlocked = s.unlockedKeys.indexOf(k) >= 0;
+        const gate = GATES[k - 1];
+        const digitLabel = unlocked && gate.cipherDigit !== null ? ` [${gate.cipherDigit}]` : '';
+        html += `<span class="key-slot ${unlocked ? 'is-unlocked' : ''}">🔑 열쇠 ${k}${digitLabel}</span>`;
+      }
+      document.getElementById('hud-keys').innerHTML = html;
+    }
+
+    function renderCipherTray() {
+      const s = appState.activeSession;
+      const tray = document.getElementById('cipher-tray');
+      if (!s || !tray) return;
+      let html = '';
+      for (let k = 1; k <= 4; k++) {
+        const unlocked = s.unlockedKeys.indexOf(k) >= 0;
+        const gate = GATES[k - 1];
+        html += `<span class="badge ${unlocked ? 'badge-gold' : 'badge-grape'}">${k}관문 암호: ${unlocked ? gate.cipherDigit : '?'}</span>`;
+      }
+      tray.innerHTML = html;
+    }
+
+    function getSceneSvg(svgId) {
+      const svgs = {
+        sickle: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--surface-container)" /><path d="M100 164 L100 72 C100 44 176 44 206 72" fill="none" stroke="var(--on-surface)" stroke-width="14" stroke-linecap="round" /><rect x="88" y="132" width="24" height="44" rx="10" fill="var(--data-4)" /><path d="M242 54 H304 V134" fill="none" stroke="var(--primary)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><circle cx="152" cy="106" r="24" fill="var(--gold-soft)" stroke="var(--gold)" stroke-width="3" /><text x="152" y="113" text-anchor="middle" font-size="16" font-weight="900" fill="var(--warning)">90°</text></svg>',
+        belly: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--surface-container)" /><polygon points="180,174 156,140 204,140" fill="var(--secondary)" /><line x1="70" y1="92" x2="290" y2="124" stroke="var(--on-surface)" stroke-width="8" stroke-linecap="round" /><rect x="44" y="42" width="76" height="36" rx="12" fill="var(--sky-soft)" stroke="var(--tertiary)" stroke-width="3" /><text x="82" y="65" text-anchor="middle" font-size="13" font-weight="800" fill="var(--on-surface)">필통 5,000원</text><rect x="228" y="60" width="96" height="50" rx="14" fill="var(--pink-soft)" stroke="var(--primary)" stroke-width="3" /><text x="276" y="90" text-anchor="middle" font-size="14" font-weight="900" fill="var(--primary)">배송비 6,000원</text></svg>',
+        stonebridge: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--sky-soft)" /><rect x="8" y="138" width="344" height="54" rx="14" fill="var(--tertiary)" /><path d="M36 142 H324 V102 H260 C236 102 222 142 180 142 C138 142 124 102 100 102 H36 Z" fill="var(--surface-container-low)" stroke="var(--outline)" stroke-width="3" /><path d="M180 62 L174 84 L184 96 L178 112" fill="none" stroke="var(--error)" stroke-width="4" stroke-linecap="round" /><circle cx="180" cy="86" r="32" fill="none" stroke="var(--primary)" stroke-width="6" /><line x1="204" y1="108" x2="232" y2="134" stroke="var(--primary)" stroke-width="8" stroke-linecap="round" /></svg>',
+        logbridge: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--sky-soft)" /><rect x="8" y="142" width="344" height="50" rx="14" fill="var(--tertiary)" /><rect x="40" y="114" width="280" height="22" rx="11" fill="var(--data-4)" /><circle cx="136" cy="70" r="18" fill="var(--primary)" /><rect x="120" y="90" width="32" height="26" rx="10" fill="var(--primary-container)" /><circle cx="224" cy="70" r="18" fill="var(--secondary)" /><rect x="208" y="90" width="32" height="26" rx="10" fill="var(--grape-soft)" /><text x="180" y="64" text-anchor="middle" font-size="22" font-weight="900" fill="var(--warning)">⚡</text></svg>',
+        catbell: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--grape-soft)" /><polygon points="94,46 114,76 80,76" fill="var(--secondary)" /><polygon points="154,46 168,76 134,76" fill="var(--secondary)" /><circle cx="124" cy="100" r="40" fill="var(--secondary)" /><circle cx="110" cy="96" r="6" fill="var(--gold-soft)" /><circle cx="138" cy="96" r="6" fill="var(--gold-soft)" /><circle cx="258" cy="102" r="30" fill="var(--gold)" /><circle cx="258" cy="112" r="7" fill="var(--on-surface)" /><path d="M180 102 H214" stroke="var(--primary)" stroke-width="5" stroke-dasharray="6 6" stroke-linecap="round" /></svg>',
+        earnail: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--pink-soft)" /><path d="M168 48 C132 48 118 82 126 118 C132 146 154 162 174 152 C192 142 184 114 170 108" fill="var(--surface-container-low)" stroke="var(--primary)" stroke-width="6" stroke-linecap="round" /><circle cx="152" cy="102" r="14" fill="var(--warning-bg)" stroke="var(--warning)" stroke-width="4" /><rect x="210" y="54" width="114" height="44" rx="16" fill="var(--surface-container-low)" stroke="var(--secondary)" stroke-width="3" /><text x="267" y="81" text-anchor="middle" font-size="14" font-weight="800" fill="var(--secondary)">숙제! 숙제! 숙제!</text></svg>',
+        fishwater: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--sky-soft)" /><path d="M8 124 Q86 106 180 124 T352 124 V192 H8 Z" fill="var(--tertiary)" /><ellipse cx="186" cy="110" rx="52" ry="28" fill="var(--primary)" /><polygon points="136,110 104,88 104,132" fill="var(--primary-container)" /><circle cx="214" cy="104" r="6" fill="var(--surface-container-low)" /><circle cx="216" cy="104" r="3" fill="var(--on-surface)" /><circle cx="266" cy="76" r="10" fill="var(--surface-container-low)" /><circle cx="288" cy="58" r="6" fill="var(--surface-container-low)" /></svg>',
+        sweathands: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--warning-bg)" /><circle cx="164" cy="106" r="46" fill="var(--surface-container-low)" stroke="var(--primary)" stroke-width="5" /><path d="M138 96 H190 M138 114 H190" stroke="var(--primary-container)" stroke-width="8" stroke-linecap="round" /><path d="M250 56 C250 56 270 84 270 96 C270 108 261 116 250 116 C239 116 230 108 230 96 C230 84 250 56 250 56 Z" fill="var(--tertiary)" /><path d="M292 84 C292 84 306 104 306 112 C306 120 299 126 292 126 C285 126 278 120 278 112 C278 104 292 84 292 84 Z" fill="var(--tertiary)" /></svg>',
+        paperlift: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--positive-bg)" /><circle cx="94" cy="78" r="22" fill="var(--primary)" /><circle cx="266" cy="78" r="22" fill="var(--secondary)" /><rect x="118" y="88" width="124" height="62" rx="12" fill="var(--surface-container-low)" stroke="var(--outline)" stroke-width="3" /><path d="M142 112 H218 M142 128 H196" stroke="var(--outline-variant)" stroke-width="5" stroke-linecap="round" /></svg>',
+        sameboat: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="18" fill="var(--sky-soft)" /><path d="M8 144 Q90 128 180 144 T352 144 V192 H8 Z" fill="var(--tertiary)" /><path d="M76 118 H284 L256 154 H104 Z" fill="var(--data-4)" /><circle cx="144" cy="84" r="18" fill="var(--primary)" /><circle cx="216" cy="84" r="18" fill="var(--secondary)" /><rect x="128" y="102" width="32" height="18" rx="8" fill="var(--primary-container)" /><rect x="200" y="102" width="32" height="18" rx="8" fill="var(--grape-soft)" /></svg>'
+      };
+      return svgs[svgId] || svgs.sameboat;
+    }
+
+    function renderPlayQuestion() {
+      const s = appState.activeSession;
+      if (!s) return;
+      const q = QUESTIONS[s.currentQuestionIndex];
+      const gate = GATES[q.gateId - 1];
+      s.currentGate = q.gateId;
+      selectedOptionIndex = null;
+      currentQuestionSolved = false;
+      currentQuestionFailedIndices = [];
+      currentQuestionAttempts = 0;
+      visualClueOpen = false;
+      updateStudentHud();
+      renderCipherTray();
+      document.getElementById('gate-badge').textContent = `제${gate.id}관문`;
+      document.getElementById('gate-title').textContent = gate.title;
+      document.getElementById('gate-story').textContent = gate.story;
+      document.getElementById('question-counter').textContent = `문제 ${s.currentQuestionIndex + 1} / ${QUESTIONS.length}`;
+      document.getElementById('play-progress-fill').style.width = `${((s.currentQuestionIndex + 1) / QUESTIONS.length) * 100}%`;
+      document.getElementById('scene-svg-box').innerHTML = getSceneSvg(q.svgId);
+      const visualClueBox = document.getElementById('visual-clue-text');
+      visualClueBox.textContent = q.visualClue;
+      visualClueBox.classList.add('is-hidden');
+      document.getElementById('btn-visual-clue').innerHTML = '<i data-lucide="search" aria-hidden="true"></i><span>돋보기 힌트 보기</span>';
+      document.getElementById('q-category-badge').textContent = q.category;
+      const attemptBadge = document.getElementById('q-attempt-badge');
+      attemptBadge.textContent = '첫 번째 도전';
+      attemptBadge.className = 'badge badge-sky';
+      document.getElementById('q-prompt').textContent = q.prompt;
+      document.getElementById('q-context-box').textContent = q.context;
+      document.getElementById('options-list').innerHTML = q.options.map(function(opt, idx) {
+        return `<button type="button" class="option-btn" data-opt-idx="${idx}" onclick="selectOption(${idx})"><span class="row-wrap" style="flex-wrap: nowrap;"><span class="option-num">${idx + 1}</span><span>${opt}</span></span></button>`;
+      }).join('');
+      const fb = document.getElementById('feedback-box');
+      fb.classList.add('is-hidden');
+      fb.innerHTML = '';
+      const btnSubmit = document.getElementById('btn-submit-answer');
+      btnSubmit.disabled = true;
+      btnSubmit.classList.remove('is-hidden');
+      document.getElementById('btn-next-question').classList.add('is-hidden');
+      document.getElementById('btn-next-label').textContent = (s.currentQuestionIndex % 2 === 1) ? '관문 열쇠 받기' : '다음 문제로 이동';
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function toggleVisualClue() {
+      const box = document.getElementById('visual-clue-text');
+      const btn = document.getElementById('btn-visual-clue');
+      visualClueOpen = !visualClueOpen;
+      box.classList.toggle('is-hidden', !visualClueOpen);
+      btn.innerHTML = visualClueOpen
+        ? '<i data-lucide="eye-off" aria-hidden="true"></i><span>돋보기 힌트 닫기</span>'
+        : '<i data-lucide="search" aria-hidden="true"></i><span>돋보기 힌트 보기</span>';
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function selectOption(idx) {
+      if (currentQuestionSolved || currentQuestionFailedIndices.indexOf(idx) >= 0) return;
+      selectedOptionIndex = idx;
+      document.querySelectorAll('#options-list .option-btn').forEach(function(b) {
+        b.classList.toggle('is-selected', parseInt(b.getAttribute('data-opt-idx'), 10) === idx);
+      });
+      document.getElementById('btn-submit-answer').disabled = false;
+    }
+
+    function submitAnswer() {
+      const s = appState.activeSession;
+      if (!s || selectedOptionIndex === null || currentQuestionSolved) return;
+      const q = QUESTIONS[s.currentQuestionIndex];
+      currentQuestionAttempts += 1;
+      const fb = document.getElementById('feedback-box');
+      if (selectedOptionIndex === q.correctIndex) {
+        currentQuestionSolved = true;
+        const isFirstTry = currentQuestionAttempts === 1;
+        s.score += isFirstTry ? 10 : 7;
+        if (isFirstTry) s.firstTryCount += 1;
+        else s.retrySuccessCount += 1;
+        s.questionResults[q.id] = { attempts: currentQuestionAttempts, firstTryCorrect: isFirstTry, retried: !isFirstTry, retrySuccess: !isFirstTry, solved: true };
+        document.querySelectorAll('#options-list .option-btn').forEach(function(b) {
+          const bIdx = parseInt(b.getAttribute('data-opt-idx'), 10);
+          b.classList.remove('is-selected');
+          b.disabled = true;
+          if (bIdx === q.correctIndex) b.classList.add('is-correct');
+        });
+        fb.className = 'feedback-box is-success';
+        fb.innerHTML = `<div class="row-wrap"><span class="badge ${isFirstTry ? 'badge-positive' : 'badge-grape'}">${isFirstTry ? '1차 시도 완벽 성공! (+10점)' : '오답 재도전 극복 성공! (+7점)'}</span></div><strong>해설: ${q.explanation}</strong><span class="header-subtitle" style="margin:0;">${q.example}</span>`;
+        document.getElementById('btn-submit-answer').classList.add('is-hidden');
+        document.getElementById('btn-next-question').classList.remove('is-hidden');
+        updateStudentHud();
+        syncActiveToRecords();
+        persistAppState();
+      } else {
+        currentQuestionFailedIndices.push(selectedOptionIndex);
+        s.totalRetryAttempts += 1;
+        s.questionResults[q.id] = { attempts: currentQuestionAttempts, firstTryCorrect: false, retried: true, retrySuccess: false, solved: false };
+        document.querySelectorAll('#options-list .option-btn').forEach(function(b) {
+          const bIdx = parseInt(b.getAttribute('data-opt-idx'), 10);
+          if (bIdx === selectedOptionIndex) { b.classList.remove('is-selected'); b.classList.add('is-wrong'); b.disabled = true; }
+        });
+        selectedOptionIndex = null;
+        document.getElementById('btn-submit-answer').disabled = true;
+        const attemptBadge = document.getElementById('q-attempt-badge');
+        attemptBadge.textContent = `오답 재도전 중 (${currentQuestionAttempts + 1}번째 도전)`;
+        attemptBadge.className = 'badge badge-warning';
+        fb.className = 'feedback-box is-hint';
+        fb.innerHTML = `<div class="row-wrap"><span class="badge badge-warning">자물쇠 힌트 열림 · 오답 재도전</span></div><strong>앗! 그 보기는 열쇠가 맞지 않아요. 아래 힌트를 읽고 다시 도전해 보세요!</strong><span>${q.hint}</span>`;
+        if (!visualClueOpen) toggleVisualClue();
+        syncActiveToRecords();
+        persistAppState();
+      }
+    }
+
+    function advanceFromQuestion() {
+      const s = appState.activeSession;
+      if (!s) return;
+      const idx = s.currentQuestionIndex;
+      if (idx % 2 === 1) {
+        const gateId = QUESTIONS[idx].gateId;
+        if (s.unlockedKeys.indexOf(gateId) < 0) s.unlockedKeys.push(gateId);
+        syncActiveToRecords();
+        persistAppState();
+        renderGateClear(gateId);
+        showGameStage('stage-gate-clear');
+      } else {
+        s.currentQuestionIndex += 1;
+        syncActiveToRecords();
+        persistAppState();
+        renderPlayQuestion();
+      }
+    }
+
+    function renderGateClear(gateId) {
+      const gate = GATES[gateId - 1];
+      updateStudentHud();
+      document.getElementById('gate-clear-key-badge').textContent = `황금 열쇠 ${gateId} / 5 획득`;
+      document.getElementById('gate-clear-title').innerHTML = `${gate.title} <em>통과!</em>`;
+      document.getElementById('gate-clear-desc').textContent = gateId < 5
+        ? '멋지게 문제를 풀어 황금 열쇠를 얻었어요! 다음 관문으로 들어가 볼까요?'
+        : '드디어 다섯 번째 열쇠까지 모두 모았어요! 이제 마지막 4자리 비밀번호 자물쇠를 열 시간입니다!';
+      document.getElementById('gate-clear-cipher-note').textContent = gate.cipherClue;
+      document.getElementById('gate-clear-digit').textContent = gate.cipherDigit !== null ? String(gate.cipherDigit) : '🔑 5';
+      document.getElementById('btn-proceed-gate-label').textContent = gateId < 5 ? `제${gateId + 1}관문으로 출발` : '4자리 비밀번호 자물쇠 풀러 가기';
+    }
+
+    function proceedToNextGate() {
+      const s = appState.activeSession;
+      if (!s) return;
+      if (s.currentQuestionIndex >= QUESTIONS.length - 1) {
+        s.inVault = true;
+        syncActiveToRecords();
+        persistAppState();
+        renderVaultStage();
+        showGameStage('stage-vault');
+      } else {
+        s.currentQuestionIndex += 1;
+        s.currentGate = QUESTIONS[s.currentQuestionIndex].gateId;
+        syncActiveToRecords();
+        persistAppState();
+        renderPlayQuestion();
+        showGameStage('stage-play');
+      }
+    }
+
+    function renderVaultStage() {
+      updateStudentHud();
+      dialDigits = [0, 0, 0, 0];
+      for (let i = 0; i < 4; i++) document.getElementById(`dial-val-${i}`).textContent = '0';
+      let html = '';
+      for (let g = 0; g < 4; g++) {
+        const gate = GATES[g];
+        html += `<div class="cipher-clue-card"><span class="badge badge-gold">${g + 1}번째 자리 단서</span><div class="cipher-digit-big">${gate.cipherDigit}</div><span class="label-voice">${gate.cipherShort}</span></div>`;
+      }
+      document.getElementById('vault-clue-cards').innerHTML = html;
+      document.getElementById('vault-feedback').classList.add('is-hidden');
+    }
+
+    function stepDial(pos, delta) {
+      dialDigits[pos] = (dialDigits[pos] + delta + 10) % 10;
+      document.getElementById(`dial-val-${pos}`).textContent = String(dialDigits[pos]);
+    }
+
+    function unlockFinalVault() {
+      const s = appState.activeSession;
+      if (!s) return;
+      const entered = dialDigits.join('');
+      const fb = document.getElementById('vault-feedback');
+      if (entered === VAULT_CODE) {
+        s.escaped = true;
+        s.inVault = false;
+        stopTimer();
+        syncActiveToRecords();
+        persistAppState();
+        sendResultToGoogleSheet(s);
+        renderVictoryStage();
+        showGameStage('stage-victory');
+      } else {
+        fb.className = 'feedback-box is-hint';
+        fb.innerHTML = `<strong>찰칵! 자물쇠가 아직 열리지 않았어요.</strong><span>입력한 번호(${entered})가 맞지 않습니다. 위의 1~4번째 자리 열쇠 단서 숫자를 차례대로 확인해 맞춰 보세요!</span>`;
+      }
+    }
+
+    function renderVictoryStage() {
+      const s = appState.activeSession;
+      if (!s) return;
+      document.getElementById('victory-headline').innerHTML = `${s.studentNumber}번 ${s.studentName} 학생, 도서관 <em>탈출</em> 성공!`;
+      document.getElementById('victory-summary').textContent = `황금 열쇠 5개와 비밀 암호 ${VAULT_CODE}를 모두 해독하여 똑똑 문해력 비밀 도서관을 무사히 탈출했습니다.`;
+      document.getElementById('vic-score').textContent = `${s.score}점`;
+      document.getElementById('vic-first-try').textContent = `${s.firstTryCount} / ${QUESTIONS.length}`;
+      document.getElementById('vic-retry-count').textContent = `${s.retrySuccessCount}회`;
+      document.getElementById('vic-time').textContent = formatDuration(s.elapsedSec);
+      document.getElementById('victory-review-grid').innerHTML = QUESTIONS.map(function(q, idx) {
+        const res = s.questionResults[q.id];
+        const badgeHtml = res && res.firstTryCorrect ? '<span class="badge badge-positive">1차 완벽 정답</span>' : '<span class="badge badge-grape">재도전 극복</span>';
+        return `<article class="review-card"><div class="row-between"><span class="label-voice">${idx + 1}. ${q.category}</span>${badgeHtml}</div><h3>${q.shortLabel}</h3><p class="header-subtitle" style="margin:0;">${q.explanation}</p></article>`;
+      }).join('');
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function startNewStudentFromVictory() {
+      appState.activeSession = null;
+      stopTimer();
+      persistAppState();
+      document.getElementById('input-student-num').value = '';
+      document.getElementById('input-student-name').value = '';
+      checkLobbyResume();
+      showGameStage('stage-lobby');
+    }
+
+    function updateClassTitle(val) {
+      appState.classTitle = String(val || '').trim() || '우리 반 속담·관용구 방탈출';
+      persistAppState();
+    }
+
+    function renderTeacherDashboard() {
+      const records = appState.records || [];
+      const total = records.length;
+      const escapedList = records.filter(function(r) { return r.escaped; });
+      const escapeRate = total > 0 ? Math.round((escapedList.length / total) * 100) : 0;
+      const avgScore = total > 0 ? Math.round(records.reduce(function(acc, r) { return acc + (r.score || 0); }, 0) / total) : 0;
+      let totalRetried = 0, totalRetryOk = 0;
+      records.forEach(function(r) {
+        const qMap = r.questionResults || {};
+        Object.keys(qMap).forEach(function(qid) {
+          if (qMap[qid] && qMap[qid].retried) {
+            totalRetried += 1;
+            if (qMap[qid].retrySuccess) totalRetryOk += 1;
+          }
+        });
+      });
+      const retryRate = totalRetried > 0 ? Math.round((totalRetryOk / totalRetried) * 100) : 0;
+      document.getElementById('kpi-total-students').textContent = `${total}명`;
+      document.getElementById('kpi-total-sub').textContent = total > 0 ? `현재 진행 중 ${total - escapedList.length}명` : '도전 기록 대기 중';
+      document.getElementById('kpi-escape-rate').textContent = `${escapeRate}%`;
+      document.getElementById('kpi-escape-sub').textContent = `${escapedList.length}명 탈출 성공`;
+      document.getElementById('kpi-avg-score').textContent = `${avgScore}점`;
+      document.getElementById('kpi-retry-rate').textContent = `${retryRate}%`;
+      document.getElementById('kpi-retry-sub').textContent = `${totalRetryOk}건 / ${totalRetried}건 극복`;
+      renderErrorRateChart(records);
+      renderStudentTable(records);
+    }
+
+    function renderErrorRateChart(records) {
+      const container = document.getElementById('error-rate-chart');
+      container.innerHTML = QUESTIONS.map(function(q, idx) {
+        let attempted = 0, firstWrong = 0;
+        records.forEach(function(r) {
+          const res = r.questionResults ? r.questionResults[q.id] : null;
+          if (res) { attempted += 1; if (!res.firstTryCorrect) firstWrong += 1; }
+        });
+        const rate = attempted > 0 ? Math.round((firstWrong / attempted) * 100) : 0;
+        const barClass = rate >= 45 ? '' : (rate >= 25 ? 'is-medium' : 'is-low');
+        return `<div class="lollipop-row"><div class="lollipop-label"><span>${idx + 1}. ${q.shortLabel}</span>${rate >= 45 && attempted > 0 ? '<span class="badge badge-pink">복습</span>' : ''}</div><div class="lollipop-track"><div class="lollipop-bar ${barClass}" style="width:${rate}%;">${rate > 0 ? '<span class="lollipop-dot"></span>' : ''}</div></div><div class="lollipop-val">${rate}% (${firstWrong}/${attempted})</div></div>`;
+      }).join('');
+    }
+
+    function renderStudentTable(records) {
+      const emptyEl = document.getElementById('teacher-empty-state');
+      const wrapEl = document.getElementById('teacher-table-wrap');
+      const tbody = document.getElementById('teacher-tbody');
+      if (records.length === 0) {
+        emptyEl.classList.remove('is-hidden');
+        wrapEl.classList.add('is-hidden');
+        tbody.innerHTML = '';
+        return;
+      }
+      emptyEl.classList.add('is-hidden');
+      wrapEl.classList.remove('is-hidden');
+      const filterVal = document.getElementById('filter-status').value;
+      const sortVal = document.getElementById('sort-students').value;
+      let filtered = records.filter(function(r) {
+        if (filterVal === 'escaped') return r.escaped;
+        if (filterVal === 'playing') return !r.escaped;
+        if (filterVal === 'retry_hero') return (r.retrySuccessCount || 0) >= 1;
+        return true;
+      });
+      filtered.sort(function(a, b) {
+        if (sortVal === 'score') return (b.score || 0) - (a.score || 0);
+        if (sortVal === 'recent') return (b.updatedAt || 0) - (a.updatedAt || 0);
+        return (a.studentNumber || 0) - (b.studentNumber || 0);
+      });
+      tbody.innerHTML = filtered.length ? filtered.map(function(r) {
+        const statusBadge = r.escaped ? '<span class="badge badge-positive">탈출 완료 (🔑 5)</span>' : `<span class="badge badge-sky">제${r.currentGate || 1}관문 (🔑 ${r.unlockedKeysCount || 0})</span>`;
+        const qMap = r.questionResults || {};
+        const retriedList = [];
+        let retriedCount = 0, retryOkCount = 0;
+        QUESTIONS.forEach(function(q, idx) {
+          const item = qMap[q.id];
+          if (item && item.retried) { retriedCount += 1; if (item.retrySuccess) retryOkCount += 1; retriedList.push(`${idx + 1}번`); }
+        });
+        return `<tr><td><strong>${r.studentNumber}번</strong></td><td>${r.studentName}${r.isDemo ? ' <span class="badge badge-gold">예시</span>' : ''}</td><td>${statusBadge}</td><td><strong>${r.score || 0}점</strong></td><td>${r.firstTryCount || 0} / 10</td><td>${retriedCount > 0 ? `<span class="badge badge-grape">${retryOkCount} / ${retriedCount} 극복</span>` : '<span class="label-voice">오답 없음</span>'}</td><td>${retriedList.length ? retriedList.join(', ') : '—'}</td><td>${formatDuration(r.elapsedSec || 0)}</td></tr>`;
+      }).join('') : '<tr><td colspan="8" style="text-align:center;color:var(--on-surface-variant);">선택한 조건에 해당하는 학생이 없습니다.</td></tr>';
+    }
+
+    function loadDemoClassData() {
+      const demoProfiles = [
+        { num: 1, name: '강민준', escaped: true, sec: 245, wrongIds: ['q5'] },
+        { num: 2, name: '김서연', escaped: true, sec: 198, wrongIds: [] },
+        { num: 3, name: '박도윤', escaped: true, sec: 312, wrongIds: ['q2', 'q5', 'q10'] },
+        { num: 4, name: '이하은', escaped: true, sec: 264, wrongIds: ['q6', 'q9'] },
+        { num: 5, name: '정우진', escaped: false, sec: 152, gate: 4, wrongIds: ['q5', 'q6'] },
+        { num: 6, name: '최지우', escaped: true, sec: 229, wrongIds: ['q5'] }
+      ];
+      const realRecords = (appState.records || []).filter(function(r) { return !r.isDemo; });
+      const demoRecords = demoProfiles.map(function(p) {
+        const qCount = p.escaped ? 10 : ((p.gate - 1) * 2 + 1);
+        const qResults = {};
+        let score = 0, firstTryCount = 0, retrySuccessCount = 0;
+        for (let i = 0; i < qCount; i++) {
+          const q = QUESTIONS[i];
+          const wasWrong = p.wrongIds.indexOf(q.id) >= 0;
+          if (wasWrong) { qResults[q.id] = { attempts: 2, firstTryCorrect: false, retried: true, retrySuccess: true, solved: true }; score += 7; retrySuccessCount += 1; }
+          else { qResults[q.id] = { attempts: 1, firstTryCorrect: true, retried: false, retrySuccess: false, solved: true }; score += 10; firstTryCount += 1; }
+        }
+        return { id: 'demo_' + p.num, studentNumber: p.num, studentName: p.name, startedAt: Date.now() - p.sec * 1000, updatedAt: Date.now(), elapsedSec: p.sec, currentGate: p.escaped ? 5 : p.gate, unlockedKeysCount: p.escaped ? 5 : (p.gate - 1), score, firstTryCount, retrySuccessCount, totalRetryAttempts: retrySuccessCount, escaped: p.escaped, questionResults: qResults, isDemo: true };
+      });
+      appState.records = realRecords.concat(demoRecords);
+      persistAppState();
+      renderTeacherDashboard();
+      const notice = document.getElementById('teacher-notice');
+      notice.className = 'feedback-box is-success';
+      notice.textContent = '체험용 학급 예시 학생 6명의 기록을 불러왔습니다. (실제 학생이 입장하면 함께 누적됩니다.)';
+    }
+
+    function resetAllRecords(btn) {
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.innerHTML = '<i data-lucide="alert-triangle" aria-hidden="true"></i><span>정말 초기화할까요? (한 번 더 클릭)</span>';
+        if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.innerHTML = '<i data-lucide="trash-2" aria-hidden="true"></i><span>기록 초기화</span>';
+      appState.records = [];
+      appState.activeSession = null;
+      stopTimer();
+      persistAppState();
+      checkLobbyResume();
+      renderTeacherDashboard();
+      const notice = document.getElementById('teacher-notice');
+      notice.className = 'feedback-box is-hint';
+      notice.textContent = '모든 학생 도전 기록이 깨끗하게 초기화되었습니다.';
+      if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
+    }
+
+    function exportClassCsv() {
+      const records = appState.records || [];
+      const notice = document.getElementById('teacher-notice');
+      if (!records.length) {
+        notice.className = 'feedback-box is-hint';
+        notice.textContent = '내보낼 학생 기록이 아직 없습니다.';
+        return;
+      }
+      const header = ['번호', '이름', '탈출여부', '현재관문', '점수', '1차정답', '재도전극복', '소요시간(초)'];
+      const rows = records.map(function(r) {
+        return [r.studentNumber, `"${String(r.studentName || '').replace(/"/g, '""')}"`, r.escaped ? '탈출완료' : '진행중', r.currentGate || 1, r.score || 0, r.firstTryCount || 0, r.retrySuccessCount || 0, r.elapsedSec || 0].join(',');
+      });
+      const csvContent = '\uFEFF' + [header.join(',')].concat(rows).join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '속담관용구_방탈출_학급결과.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+      notice.className = 'feedback-box is-success';
+      notice.textContent = '학급 방탈출 결과 CSV 파일을 내보냈습니다.';
+    }
+
+    function copyShareGuide() {
+      const code = document.getElementById('input-qr-text').value || appState.qrShareText;
+      const guide = `[${appState.classTitle}] 속담·관용구 방탈출에 번호와 이름을 입력하고 입장하세요! 공유 코드/링크: ${code}`;
+      const statusBox = document.getElementById('qr-copy-status');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(guide).then(function() {
+          statusBox.className = 'feedback-box is-success';
+          statusBox.textContent = `입장 안내 문구를 복사했습니다: "${guide}"`;
+        });
+      }
+    }
+
+    const QR_GF_EXP = new Array(512), QR_GF_LOG = new Array(256);
+    (function() {
+      let x = 1;
+      for (let i = 0; i < 255; i++) { QR_GF_EXP[i] = x; QR_GF_LOG[x] = i; x = (x << 1) ^ (x & 0x80 ? 0x11d : 0); }
+      for (let i = 255; i < 512; i++) QR_GF_EXP[i] = QR_GF_EXP[i - 255];
+    })();
+    function qrGfMul(a, b) { return (a === 0 || b === 0) ? 0 : QR_GF_EXP[QR_GF_LOG[a] + QR_GF_LOG[b]]; }
+    function qrRsRemainder(data, ecLen) {
+      let gen = [1];
+      for (let i = 0; i < ecLen; i++) {
+        const next = new Array(gen.length + 1).fill(0);
+        for (let j = 0; j < gen.length; j++) { next[j] ^= gen[j]; next[j + 1] ^= qrGfMul(gen[j], QR_GF_EXP[i]); }
+        gen = next;
+      }
+      const rem = new Array(ecLen).fill(0);
+      for (let i = 0; i < data.length; i++) {
+        const factor = data[i] ^ rem[0]; rem.shift(); rem.push(0);
+        if (factor !== 0) for (let j = 0; j < ecLen; j++) rem[j] ^= qrGfMul(gen[j + 1], factor);
+      }
+      return rem;
+    }
+    function encodeUtf8Bytes(str) {
+      const bytes = [];
+      for (let i = 0; i < str.length; i++) {
+        const code = str.charCodeAt(i);
+        if (code < 0x80) bytes.push(code);
+        else if (code < 0x800) bytes.push(0xc0 | (code >> 6), 0x80 | (code & 0x3f));
+        else bytes.push(0xe0 | (code >> 12), 0x80 | ((code >> 6) & 0x3f), 0x80 | (code & 0x3f));
+      }
+      return bytes;
+    }
+    function buildQrMatrix(text) {
+      const specs = [
+        { ver: 1, data: 19, ec: 7, align: [] },
+        { ver: 2, data: 34, ec: 10, align: [6, 18] },
+        { ver: 3, data: 55, ec: 15, align: [6, 22] },
+        { ver: 4, data: 80, ec: 20, align: [6, 26] },
+        { ver: 5, data: 108, ec: 26, align: [6, 30] }
+      ];
+      let bytes = encodeUtf8Bytes(text || 'SMART-ESCAPE');
+      if (bytes.length > 106) bytes = bytes.slice(0, 106);
+      let spec = specs[specs.length - 1];
+      for (let i = 0; i < specs.length; i++) { if (bytes.length <= specs[i].data - 2) { spec = specs[i]; break; } }
+      const bits = [];
+      function pushBits(val, len) { for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1); }
+      pushBits(4, 4); pushBits(bytes.length, 8);
+      for (let i = 0; i < bytes.length; i++) pushBits(bytes[i], 8);
+      const maxBits = spec.data * 8;
+      pushBits(0, Math.min(4, maxBits - bits.length));
+      while (bits.length % 8 !== 0) bits.push(0);
+      let toggle = true;
+      while (bits.length < maxBits) { pushBits(toggle ? 0xec : 0x11, 8); toggle = !toggle; }
+      const dataCodewords = [];
+      for (let i = 0; i < bits.length; i += 8) { let b = 0; for (let k = 0; k < 8; k++) b = (b << 1) | bits[i + k]; dataCodewords.push(b); }
+      const allCodewords = dataCodewords.concat(qrRsRemainder(dataCodewords, spec.ec));
+      const size = spec.ver * 4 + 17;
+      const mat = Array.from({ length: size }, function() { return new Array(size).fill(null); });
+      const fixed = Array.from({ length: size }, function() { return new Array(size).fill(false); });
+      function setMod(r, c, v, f) { if (r >= 0 && r < size && c >= 0 && c < size) { mat[r][c] = v; if (f) fixed[r][c] = true; } }
+      function placeFinder(r0, c0) {
+        for (let r = -1; r <= 7; r++) for (let c = -1; c <= 7; c++) {
+          const onBorder = r === -1 || r === 7 || c === -1 || c === 7;
+          const dark = !onBorder && (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4));
+          setMod(r0 + r, c0 + c, dark ? 1 : 0, true);
+        }
+      }
+      placeFinder(0, 0); placeFinder(0, size - 7); placeFinder(size - 7, 0);
+      for (let i = 8; i < size - 8; i++) { if (!fixed[6][i]) setMod(6, i, i % 2 === 0 ? 1 : 0, true); if (!fixed[i][6]) setMod(i, 6, i % 2 === 0 ? 1 : 0, true); }
+      setMod(size - 8, 8, 1, true);
+      const streamBits = [];
+      for (let i = 0; i < allCodewords.length; i++) for (let b = 7; b >= 0; b--) streamBits.push((allCodewords[i] >> b) & 1);
+      let bitIdx = 0, upward = true;
+      for (let col = size - 1; col >= 1; col -= 2) {
+        if (col === 6) col = 5;
+        for (let step = 0; step < size; step++) {
+          const row = upward ? size - 1 - step : step;
+          for (let off = 0; off < 2; off++) {
+            const c = col - off;
+            if (!fixed[row][c]) mat[row][c] = bitIdx < streamBits.length ? streamBits[bitIdx++] : 0;
+          }
+        }
+        upward = !upward;
+      }
+      for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) if (!fixed[r][c] && (r + c) % 2 === 0) mat[r][c] ^= 1;
+      return mat;
+    }
+
+    function updateQrText(val) {
+      appState.qrShareText = String(val || '').trim() || '똑똑문해력-방탈출-미션';
+      renderTeacherQr(appState.qrShareText);
+      persistAppState();
+    }
+
+    function renderTeacherQr(text) {
+      const box = document.getElementById('qr-svg-box');
+      if (!box) return;
+      const matrix = buildQrMatrix(String(text || '').trim() || '똑똑문해력-방탈출-미션');
+      const n = matrix.length, pad = 4, total = n + pad * 2;
+      let rects = `<rect x="0" y="0" width="${total}" height="${total}" fill="var(--surface-container-low)" />`;
+      for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (matrix[r][c] === 1) rects += `<rect x="${c + pad}" y="${r + pad}" width="1" height="1" fill="var(--on-surface)" />`;
+      box.innerHTML = `<svg viewBox="0 0 ${total} ${total}" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">${rects}</svg>`;
+    }
+
+    document.addEventListener('DOMContentLoaded', loadInitialState);
+  </script>
+</body>
+</html>
